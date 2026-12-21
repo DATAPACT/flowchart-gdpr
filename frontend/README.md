@@ -1,4 +1,4 @@
-# flowchart-viz
+# frontend
 
 Renders the tagged GDPR decision graph (`src/flowchart.json`) as a proper
 flowchart using React Flow + ELK layered auto-layout (orthogonal edge routing).
@@ -9,11 +9,11 @@ flowchart using React Flow + ELK layered auto-layout (orthogonal edge routing).
 
 ## Run
 
-This repo lives on a FAT filesystem, so install without symlinked bins:
+Needs Node.js 20.
 
 ```
-npm install --no-bin-links
-node node_modules/vite/bin/vite.js dev      # or: build / preview
+npm ci
+npm run dev       # or: build / preview
 ```
 
 To refresh the data: `npm run import-visio -- path/to/drawing.vsdx`, then commit
@@ -22,7 +22,7 @@ To refresh the data: `npm run import-visio -- path/to/drawing.vsdx`, then commit
 ## Tests
 
 ```
-node node_modules/vitest/vitest.mjs run      # or: npm test
+npm test
 ```
 
 ## MCP server: let an LLM walk the flowchart
@@ -35,7 +35,7 @@ the statuses and obligations reached.
 Register it with Claude Code (use the absolute path on your machine):
 
 ```
-claude mcp add gdpr-flowchart -- node /absolute/path/to/flowchart-viz/mcp/server.js
+claude mcp add gdpr-flowchart -- node /absolute/path/to/frontend/mcp/server.js
 ```
 
 or with any MCP client that runs stdio servers:
@@ -43,7 +43,7 @@ or with any MCP client that runs stdio servers:
 ```json
 {
   "mcpServers": {
-    "gdpr-flowchart": { "command": "node", "args": ["/absolute/path/to/flowchart-viz/mcp/server.js"] }
+    "gdpr-flowchart": { "command": "node", "args": ["/absolute/path/to/frontend/mcp/server.js"] }
   }
 }
 ```

@@ -51,7 +51,7 @@ Type in the search box to find a node and centre the chart on it. Click a node t
 ## 7. Using your own chart
 
 - **In the browser:** use the chart source card to upload a Visio `.vsdx` file (older `.vsd` files must be re-saved as `.vsdx`). It is kept in your browser's local storage, with separate progress, and can be reset to the built-in chart or downloaded as JSON. Nothing is sent to a server.
-- **For everyone who uses your deployment:** run `npm run import-visio -- drawing.vsdx` in `flowchart-viz/`, which rewrites `src/flowchart.json`, then rebuild.
+- **For everyone who uses your deployment:** run `npm run import-visio -- drawing.vsdx` in `frontend/`, which rewrites `src/flowchart.json`, then rebuild.
 
 ## 8. Saved progress and privacy
 

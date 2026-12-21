@@ -26,14 +26,14 @@ Beta, version 1.0.0.
 
 ```bash
 # Docker (serves the app on http://localhost:8080)
-cd flowchart-viz
+cd frontend
 docker compose up --build web
 
 # or without Docker (Node 20+)
-cd flowchart-viz
+cd frontend
 npm ci
 npm run dev        # development server
-npm run build      # static site in dist/, serve with any web server
+BASE_PATH=/ npm run build   # static site in dist/, serve it at the root of any web server
 ```
 
 Full instructions: [2nd Year Technical Release](2nd%20Year%20Technical%20Release.md).
@@ -46,7 +46,7 @@ Full instructions: [2nd Year Technical Release](2nd%20Year%20Technical%20Release
 
 ## Source code and repository
 
-https://github.com/Blowdire/flowchart-gdpr (tool in the `flowchart-viz/` folder).
+https://github.com/Blowdire/flowchart-gdpr (tool in the `frontend/` folder).
 
 ## Screenshots
 

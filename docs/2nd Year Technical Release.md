@@ -24,7 +24,7 @@ All capabilities are new in this release:
 ### Requirements and compatibility
 
 - Supported platforms/runtimes: any modern desktop or mobile browser; build needs Node.js 20; Docker is optional.
-- Dependencies/integrations: React 19, @xyflow/react 12, Ant Design 6, elkjs 0.12, Vite 6 (see `flowchart-viz/package.json`). No external services.
+- Dependencies/integrations: React 19, @xyflow/react 12, Ant Design 6, elkjs 0.12, Vite 6 (see `frontend/package.json`). No external services.
 - Compatibility with previous versions: N/A.
 - Known limitations: beta; progress is stored per browser; legal content equals the source chart; no authentication.
 
@@ -38,23 +38,23 @@ Docker (serves on http://localhost:8080):
 
 ```bash
 git clone https://github.com/Blowdire/flowchart-gdpr.git
-cd flowchart-gdpr/flowchart-viz
+cd flowchart-gdpr/frontend
 docker compose up --build web
 ```
 
-Or build only the image: `docker build --target web -t flowchart-viz .` then `docker run -p 8080:80 flowchart-viz`.
+Or build only the image: `docker build --target web -t frontend .` then `docker run -p 8080:80 frontend`.
 
 Without Docker (Node 20):
 
 ```bash
-cd flowchart-gdpr/flowchart-viz
+cd flowchart-gdpr/frontend
 npm ci
 npm run dev       # development server
-npm run build     # static files in dist/; serve with any web server
+BASE_PATH=/ npm run build   # static files in dist/; serve them at the root of any web server
 npm test          # test suite
 ```
 
-The build uses `BASE_PATH` (default `/flowchart-gdpr/`, for GitHub Pages); set `BASE_PATH=/` to serve from a site root (the Docker image does this).
+The build uses `BASE_PATH` (default `/flowchart-gdpr/`, for GitHub Pages); the commands above and the Docker image set `BASE_PATH=/` to serve from a site root.
 
 Changing the chart: `npm run import-visio -- drawing.vsdx`, then rebuild.
 

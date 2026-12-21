@@ -6,4 +6,4 @@ In this release, users answer a short series of questions and the tool follows t
 
 The tool is available to deploy with Docker or Node.js. Contact the University of Milano-Bicocca Unimib-DatAI lab at [Unimib DatAI](https://datai.disco.unimib.it/contact/) to get started.
 
-\*\*Acknowledgement: The development and integration of this tool was funded by the DataPACT project, EC Horizon Europe Grant Agreement No. 101189771 (https://cordis.europa.eu/project/id/101189771)
+**Acknowledgement:** The development and integration of this tool was funded by the DataPACT project, EC Horizon Europe Grant Agreement No. 101189771 (https://cordis.europa.eu/project/id/101189771)

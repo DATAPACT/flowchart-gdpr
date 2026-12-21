@@ -3,7 +3,7 @@
 __pycache__/
 
 # Drawings and generated chart files stay local; the app's chart is
-# flowchart-viz/src/flowchart.json
+# frontend/src/flowchart.json
 *.vsdx
 *.vsd
 *.drawio
