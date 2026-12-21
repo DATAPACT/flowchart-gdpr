@@ -1,6 +1,7 @@
 {
   "name": "flowchart-viz",
   "private": true,
+  "license": "MIT-0",
   "version": "1.0.0",
   "type": "module",
   "scripts": {

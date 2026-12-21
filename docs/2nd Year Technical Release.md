@@ -1,10 +1,9 @@
-### GDPR Flowchart Navigator (flowchart-viz) 1.0.0
+### GDPR Flowchart Navigator
 
 - Release date: 2026-12-18
 - Repository: https://github.com/Blowdire/flowchart-gdpr
 - Release/tag: `[TO FILL: URL, after tagging v1.0.0]`
-- Release owner/contact: University of Milano-Bicocca, Unimib-DatAI lab, `[TO FILL: contact/link]`
-- Previous version: N/A (first release)
+- Release owner/contact: University of Milano-Bicocca, [Unimib-DatAI lab](https://datai.disco.unimib.it/contact/)
 - Status: beta
 
 ### Summary
