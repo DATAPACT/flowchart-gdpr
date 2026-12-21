@@ -1,2 +1,16 @@
 /.claude
 .DS_Store
+__pycache__/
+
+# Drawings and generated chart files stay local; the app's chart is
+# flowchart-viz/src/flowchart.json
+*.vsdx
+*.vsd
+*.drawio
+*.drawio.bkp
+/flowchart.json
+/subtree.json
+
+# Partner guidance, not part of the repo
+/END_OF_YEAR_2_RELEASE_GUIDANCE.md
+END_OF_YEAR_2_RELEASE_GUIDANCE.md

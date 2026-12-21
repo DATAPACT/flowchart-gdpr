@@ -1,7 +1,6 @@
 # flowchart-viz
 
-Renders the tagged GDPR decision graph (`src/flowchart.json`, a copy of the
-repo-root `subtree.json` produced by `generate_subtree_json.py`) as a proper
+Renders the tagged GDPR decision graph (`src/flowchart.json`) as a proper
 flowchart using React Flow + ELK layered auto-layout (orthogonal edge routing).
 
 - Nodes are laid out top-to-bottom, coloured by `reverse_engineering_type`
@@ -17,8 +16,8 @@ npm install --no-bin-links
 node node_modules/vite/bin/vite.js dev      # or: build / preview
 ```
 
-To refresh the data: regenerate `subtree.json` at the repo root, then
-`cp ../subtree.json src/flowchart.json`.
+To refresh the data: `npm run import-visio -- path/to/drawing.vsdx`, then commit
+`src/flowchart.json`. Drawings themselves are not tracked in git.
 
 ## Tests
 

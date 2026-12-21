@@ -117,7 +117,7 @@ export default function NavPanel({ nav, current = 0, onSwitch, onHide, onShow = 
   return (
     <Card
       size="small"
-      title="Navigation"
+      title={<>Navigation <Text type="secondary" style={{ fontSize: 11, fontWeight: 400 }}>v{__APP_VERSION__}</Text></>}
       variant="borderless"
       style={{ height: "100%", borderRadius: 0, display: "flex", flexDirection: "column" }}
       styles={{ body: { overflow: "auto", flex: 1, minHeight: 0 } }}
