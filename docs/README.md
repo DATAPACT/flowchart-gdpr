@@ -64,7 +64,7 @@ https://github.com/Blowdire/flowchart-gdpr (tool in the `frontend/` folder).
 
 ## Licence
 
-The source code is released under [MIT No Attribution (MIT-0)](../LICENSE): use, modify and redistribute it for any purpose, with no attribution required.
+The source code is released under the [Apache License 2.0](../LICENSE). Redistributions must keep the licence text and the [NOTICE](../NOTICE) file.
 
 ## Contact
 
