@@ -46,7 +46,7 @@ Full instructions: [2nd Year Technical Release](2nd%20Year%20Technical%20Release
 
 ## Source code and repository
 
-https://github.com/Blowdire/flowchart-gdpr (tool in the `frontend/` folder).
+https://github.com/DATAPACT/flowchart-gdpr (tool in the `frontend/` folder).
 
 ## Screenshots
 

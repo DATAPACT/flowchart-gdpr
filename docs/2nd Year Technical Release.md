@@ -1,8 +1,8 @@
 ### GDPR Flowchart Navigator
 
-- Release date: 2026-12-18
-- Repository: https://github.com/Blowdire/flowchart-gdpr
-- Release/tag: `[TO FILL: URL, after tagging v1.0.0]`
+- Release date: 2026-12-23
+- Repository: https://github.com/DATAPACT/flowchart-gdpr
+- Release/tag: https://github.com/DATAPACT/flowchart-gdpr/releases/tag/v1.0.0
 - Release owner/contact: University of Milano-Bicocca, [Unimib-DatAI lab](https://datai.disco.unimib.it/contact/)
 - Status: beta
 
@@ -37,7 +37,7 @@ No previous version; no migration needed.
 Docker (serves on http://localhost:8080):
 
 ```bash
-git clone https://github.com/Blowdire/flowchart-gdpr.git
+git clone https://github.com/DATAPACT/flowchart-gdpr.git
 cd flowchart-gdpr/frontend
 docker compose up --build web
 ```
